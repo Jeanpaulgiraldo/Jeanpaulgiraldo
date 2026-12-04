@@ -53,7 +53,7 @@
 ---
 
 ### 📜 key certificate
-* ☁️ **Likeding** https://www.linkedin.com/in/jean-paul-giraldo-6b59a5275/
+* ☁️ **LinkedIn** https://www.linkedin.com/in/jean-paul-giraldo-6b59a5275/
 
 ### visit us 🖱️
 * ☁️ **https://jeanpaulgiraldo.github.io/

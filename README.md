@@ -4,7 +4,7 @@
   <h3>Full Stack Developer • UI/UX Designer • Data & Cloud Enthusiast</h3>
   
   <p>
-    Data & Product Engineer | Full Stack & Cloud Architecture | Business Intelligence Strategy | R&D in Smart Industry | Software Engineering Student
+    Data & Product Engineer | Full Stack & Cloud Architecture | Business Intelligence Strategy | R&D in Smart Industry | Software Engineering Student.
   </p>
 
   👇

@@ -7,6 +7,8 @@
     Data & Product Engineer | Full Stack & Cloud Architecture | Business Intelligence Strategy | R&D in Smart Industry | Software Engineering Student
   </p>
 
+  👇
+
   <!-- Enlaces Directos -->
   <a href="https://jeanpaulgiraldo.github.io/" target="_blank">
     <img src="https://img.shields.io/badge/Portafolio_Web-000000?style=for-the-badge&logo=githubpages&logoColor=white" />
